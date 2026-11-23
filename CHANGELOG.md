@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.28
+
+### Patch Changes
+
+- bump the dev-deps group with 2 updates
+
 ## 0.0.27
 
 ### Patch Changes
