@@ -1,5 +1,12 @@
 # @govuk-one-login/data-npm
 
+## 0.0.28
+
+### Patch Changes
+
+- 9f72fb3: - Bump the prod-deps group across 1 directory with 6 updates
+  - Bump the dev-deps group across 1 directory with 2 updates
+
 ## 0.0.27
 
 ### Patch Changes
