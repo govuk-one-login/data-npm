@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.29
+
+### Patch Changes
+
+- bump minimatch from 11.0.9 to 11.0.10
+
 ## 0.0.28
 
 ### Patch Changes
