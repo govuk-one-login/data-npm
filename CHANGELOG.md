@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.30
+
+### Patch Changes
+
+- bump cross-spawn from 7.0.6 to 7.1.2
+
 ## 0.0.29
 
 ### Patch Changes
