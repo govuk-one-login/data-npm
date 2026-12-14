@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.32
+
+### Patch Changes
+
+- Bumped eslint and prettier versions
+
 ## 0.0.31
 
 ### Patch Changes
