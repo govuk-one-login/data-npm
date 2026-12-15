@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.31
+
+### Patch Changes
+
+- Bump github actions setup-node across three workflows from version 7.1.0 to 7.2.0
+
 ## 0.0.30
 
 ### Patch Changes
