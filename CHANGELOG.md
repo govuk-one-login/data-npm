@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.33
+
+### Patch Changes
+
+- Bump changesets/cli, aws-lambda, and globals versions
+
 ## 0.0.32
 
 ### Patch Changes
