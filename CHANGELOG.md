@@ -1,5 +1,11 @@
 # @govuk-one-login/data-npm
 
+## 0.0.34
+
+### Patch Changes
+
+- Bump semver versions
+
 ## 0.0.33
 
 ### Patch Changes
